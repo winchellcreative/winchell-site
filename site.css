@@ -686,3 +686,10 @@ footer{background:#060B1E;color:#AEB6C8;padding:10px 0 44px;font-size:.92rem;pos
   .revtrack{animation:revmq 50s linear infinite!important}
   .revs:active .revtrack{animation-play-state:paused}
 }
+
+/* v-director: problem cards read as statements, not crossed out */
+#you .pain b{text-decoration:none}
+#value .wy h3{display:flex;align-items:center;gap:10px}
+
+/* v8 pills */
+.btn{border-radius:999px}
