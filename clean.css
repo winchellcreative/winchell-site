@@ -321,3 +321,14 @@ body.clean .faqs .ans a{color:#1E2841;font-weight:600;text-decoration:underline;
 body.clean .hdr .burger[aria-expanded="true"]{background:#F2F7FD}
 body.clean .hdr .burger span,body.clean .hdr .burger[aria-expanded="true"] span{background:#1E2841}
 body.clean .hdr .burger span{left:11px}
+
+/* legal */
+.legal .wrap{max-width:760px}
+body.clean .legal{padding-top:140px}
+.legal .sl{font-size:.75rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#7A8192;margin-bottom:8px}
+.legal .sec-h{text-align:left;margin-bottom:14px}
+.legal .lede{font-size:1.2rem;color:var(--ink);font-weight:600;line-height:1.5;margin-bottom:34px}
+.legal h2{font-size:1.3rem;letter-spacing:-.02em;color:var(--ink);margin:30px 0 8px}
+.legal p,.legal li{color:#4A5262;line-height:1.65}
+.legal ul{padding-left:20px;margin:8px 0;display:grid;gap:6px}
+.legal a{color:#1E2841;font-weight:600;text-decoration:underline;text-underline-offset:3px}
